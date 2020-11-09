@@ -1,7 +1,7 @@
 # SOFTWARE PREPARATION
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/><br/>
 
-## Backup the Original Firmware
+## Backup the Original Firmware
 
 **For Safety reasons I highly recommend to read the original firmware from the Smart Valve, that way you can always re-flash it and have a safe backup firmware in case something goes wrong!**
 
