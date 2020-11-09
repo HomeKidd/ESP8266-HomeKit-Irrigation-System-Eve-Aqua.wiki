@@ -53,9 +53,10 @@ _Currently the Schedule function is not available because its not reverse engine
 
 
 
-# Safety Features
+# Other
 
-For safety reasons when the device loose Wi-Fi connection during an active watering period it will turn off the Valve to save you from flooding 😄 ~~Status LED will flash 2 times every 2 minute to indicate Wi-Fi lost error!~~
+**Since iOS14 the Home app only shows 2 options for watering time! Don't worry, in the Eve app you can adjust the time from 10 seconds up to 4 hours!** 😄 
+For safety reasons when the device loose Wi-Fi connection during an active watering period it will turn off the Valve to prevent you from flooding 😄 ~~Status LED will flash 2 times every 2 minute to indicate Wi-Fi lost error!~~
 
 
  <br/> 
