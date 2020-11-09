@@ -33,7 +33,7 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 According to [Eve](https://help.evehome.com/hc/en-us/articles/360009882994-How-do-I-determine-my-system-s-flow-rate-), Flow rate can be measured using a water flow meter or by measuring the amount of water accumulated in 1 minute period. This value is used for calculating water consumption! **Eve doesn't let you enter higher values than 99.9L/min!**
 
-<img src="https://github.com/HomeKidd/Homekit-WS2812B-cffontroller/raw/master/Images/Eve_settings.PNG" width="1050"> <br/> 
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Irrigation-System-Eve-Aqua/raw/master/Images/flow_rate.PNG" width="350"> <br/> 
 
 # Total Water Consumption
 
@@ -46,6 +46,8 @@ Total consumption can be reset within the Eve app.
 Last Watered indicated when the Valve was last active and Watered For shows you the time how long the Irrigation is watering for when its running. 
 
 _Currently the current time is set via SNTP task running every minute, but the Timezone / DST cannot be adjusted currently so its maybe off! Also on first boot - until the Time task runs - maybe Never Watered or Just now showing up! Don't worry, its normal_😄 
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Irrigation-System-Eve-Aqua/raw/master/Images/homekid_aqua.PNG" width="350"> <br/>
 
 # Schedules
 
