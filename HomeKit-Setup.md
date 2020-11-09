@@ -43,7 +43,9 @@ Total consumption can be reset within the Eve app.
 
 # Watering For / Last Watered
 
-Last Watered indicated when the Valve was last active and Watered For shows you the time how long the Irrigation is watering for. Currently the current time is set via SNTP task running every minute, but the Timezone / DST cannot be adjusted currently so its maybe off! Also on first boot - until the Time task runs - maybe Never Watered or Just now showing up! Don't worry, its normal 😄 
+Last Watered indicated when the Valve was last active and Watered For shows you the time how long the Irrigation is watering for when its running. 
+
+_Currently the current time is set via SNTP task running every minute, but the Timezone / DST cannot be adjusted currently so its maybe off! Also on first boot - until the Time task runs - maybe Never Watered or Just now showing up! Don't worry, its normal_😄 
 
 # Schedules
 
